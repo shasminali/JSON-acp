@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>A project using JSON</h2>
+        <h3>in this project, we will be using JSON to store and retrieve data.</h3>
+        <h1 id="result"></h1>
+        <script>
+            async function add(a, b){
+                let response = await a + b;
+                display(response);
+            }
+            function display(some){
+                document.getElementById("result").innerHTML = some;
+            }
+            add(266669 ,73917640);
+
+        </script>
+    </body>
+</html>
